@@ -5,14 +5,15 @@
 <hr>
 <h2>Pages</h2>
 
-Page | Concepts covered
--- | --
-Fundamentals | Classes, Objects, Constructors, Access Modifiers, Properties vs Fields
-Encapsulation & Data Control | Encapsulation, Readonly, Const, IReadOnlyCollection, Null Handling
-Inheritance & Polymorphism | Inheritance, this vs base, Method Overriding, Method Overloading
-Abstractions | Abstract Classes, Interfaces, Sealed Classes
-Modern C# Patterns | Records, Generics, Static Classes, Dependency Injection, Exception Handling
-Quick Reference Card | One-line summary of every concept
+ 
+| Page | Concepts covered |
+|------|-----------------|
+| [Fundamentals](Fundamentals) | Classes, Objects, Constructors, Access Modifiers, Properties vs Fields |
+| [Encapsulation & Data Control](Encapsulation-and-Data-Control) | Encapsulation, Readonly, Const, IReadOnlyCollection, Null Handling |
+| [Inheritance & Polymorphism](Inheritance-and-Polymorphism) | Inheritance, this vs base, Method Overriding, Method Overloading |
+| [Abstractions](Abstractions) | Abstract Classes, Interfaces, Sealed Classes |
+| [Modern C# Patterns](Modern-Csharp-Patterns) | Records, Generics, Static Classes, Dependency Injection, Exception Handling |
+| [Quick Reference Card](Quick-Reference-Card) | One-line summary of every concept |
 
 
 <hr>
